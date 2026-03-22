@@ -2,7 +2,9 @@
 
 ### 🎓 Education
 **Branch:** Computer Science and Engineering Core
+<br>
 **Year:** First Year B.Tech (2025-2029)
+<br>
 **Institution:** VIT Bhopal University 
 
 ### 🎯 Learning Goals
